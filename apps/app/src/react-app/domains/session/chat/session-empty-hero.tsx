@@ -114,11 +114,19 @@ export function SessionEmptyHero(props: SessionEmptyHeroProps) {
 
   return (
     <div className="mx-auto w-full max-w-[640px] space-y-6 px-6">
-      <div className="space-y-1.5 text-center">
-        <h2 className="text-[24px] font-semibold leading-[30px] tracking-[-0.02em] text-foreground">
-          What do you need done?
-        </h2>
-        <p className="text-[13px] text-muted-foreground">Describe it in plain language</p>
+      <div className="space-y-3 text-center">
+        <img
+          src="/branding/dingding.png"
+          alt="鼎鼎"
+          className="pointer-events-none mx-auto size-[88px] object-contain sm:size-28"
+          data-testid="dingding-new-session-logo"
+        />
+        <div className="space-y-1.5">
+          <h2 className="text-[24px] font-semibold leading-[30px] tracking-[-0.02em] text-foreground">
+            What do you need done?
+          </h2>
+          <p className="text-[13px] text-muted-foreground">Describe it in plain language</p>
+        </div>
       </div>
 
       <NewTaskComposer
